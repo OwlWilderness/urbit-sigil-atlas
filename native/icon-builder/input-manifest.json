@@ -1,0 +1,37 @@
+[
+  {
+    "copy": "inputs/LICENSE",
+    "sha256": "e73d16bd0e473d8b26cd6af4b40a4ee5eccc1b8ce813574405bd924e72a7d27b",
+    "bytes": 1079
+  },
+  {
+    "copy": "inputs/native/public/GLYPH-LICENSE.txt",
+    "sha256": "167964c854de95e28d969a9f5f650dc5cadfcdf581e47a28afe52bb0102c5ce7",
+    "bytes": 1071
+  },
+  {
+    "copy": "inputs/native/public/provenance.json",
+    "sha256": "b1c1158e928d5f94370ca06e2a5047ab945136128966f315b662c09050028dcf",
+    "bytes": 239815
+  },
+  {
+    "copy": "inputs/data/glyphs.json",
+    "sha256": "30b8f9efd108cda03eca5181ebb55c2ac9d1bd96895f10a9202331c87c915a8a",
+    "bytes": 38660
+  },
+  {
+    "copy": "inputs/native/public/assets/glyphs/prefix-sig-default.svg",
+    "sha256": "12b94d7bb20e5c6f18a70de141940be19ba68d8236a01d9a23da46e9a96c2012",
+    "bytes": 571
+  },
+  {
+    "copy": "inputs/native/public/assets/glyphs/prefix-for-default.svg",
+    "sha256": "a8168f8a57344227fdf635ad348e813ee60ad1134e765262fe7e784d8a49c8de",
+    "bytes": 552
+  },
+  {
+    "copy": "inputs/native/public/assets/glyphs/suffix-mel-default.svg",
+    "sha256": "93e70f6d1e1f3a8c1081e35d887ab999c0a84b372505ad4f442059daf40d65e9",
+    "bytes": 479
+  }
+]
